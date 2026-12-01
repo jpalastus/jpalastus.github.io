@@ -1,11 +1,14 @@
 ---
 layout: default
 title: Presentation
+hide_title: true
 description: "João Paulo Almeida de Mendonça — physicist at SIMaP (CNRS · Grenoble INP · UGA), working on computational materials science, machine-learning functionals and bioinspired optimization."
 ---
 
 <div class="hero">
-  <img class="hero-photo" src="{{ site.baseurl }}/profile.png" alt="Photo of João Paulo Almeida de Mendonça">
+  <div class="hero-photo-block">
+    <img class="hero-photo" src="{{ site.baseurl }}/profile.png" alt="Photo of João Paulo Almeida de Mendonça">
+  </div>
   <div class="hero-text">
     <h1>João Paulo Almeida de Mendonça</h1>
     <p class="hero-role">Chargé de recherche CNRS · SIMaP, Grenoble, France (He/Him)</p>
@@ -21,7 +24,7 @@ description: "João Paulo Almeida de Mendonça — physicist at SIMaP (CNRS · G
       At <a href="https://simap.grenoble-inp.fr/en/">SIMaP</a>, I develop
       <a href="https://doi.org/10.1021/acs.jctc.3c00600">machine-learning density functionals</a> to explore
       potential energy surfaces with DFT, with a focus on transition-metal complexes and nanoclusters. I am also
-      part of the <a href="https://diamond-diadem.github.io/en/">DIAMOND project</a> (PEPR DIADEM), where I use to built
+      part of the <a href="https://diamond-diadem.github.io/en/">DIAMOND project</a> (PEPR DIADEM), where I used to build
       <a href="https://doi.org/10.1002/adem.202503185">reproducible container solutions and machine-learning workflows</a>
       for materials science.
     </p>
